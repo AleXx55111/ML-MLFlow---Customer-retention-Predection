@@ -1,0 +1,9 @@
+name: customer-retention-mlflow
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      tune: {type: bool, default: false}
+    command: "python src/train.py {--tune}"

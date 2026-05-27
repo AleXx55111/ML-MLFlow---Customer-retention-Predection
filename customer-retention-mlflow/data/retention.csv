@@ -1,0 +1,17 @@
+customer_name,tenure,monthly_charges,total_charges,contract_type,complaints,retention_status
+Rahul Sharma,12,799,9588,Monthly,3,No
+Priya Nair,24,599,14376,Yearly,1,Yes
+Amit Verma,5,999,4995,Monthly,5,No
+Sneha Iyer,36,499,17964,Two year,0,Yes
+Karan Mehta,8,899,7192,Monthly,4,No
+Anjali Rao,48,399,19152,Two year,0,Yes
+Vikram Singh,18,699,12582,Yearly,2,Yes
+Neha Kapoor,3,1099,3297,Monthly,6,No
+Arjun Menon,30,549,16470,Yearly,1,Yes
+Meera Joshi,60,349,20940,Two year,0,Yes
+Rohan Das,7,949,6643,Monthly,4,No
+Divya Pillai,42,459,19278,Two year,0,Yes
+Suresh Kumar,10,849,8490,Monthly,3,No
+Nisha George,28,579,16212,Yearly,1,Yes
+Farhan Ali,4,1050,4200,Monthly,5,No
+Pooja Shah,55,379,20845,Two year,0,Yes
